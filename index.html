@@ -1,188 +1,271 @@
 <!DOCTYPE html>
-<html lang="en">  <head>
+<html lang="en">
+  <head>
     <title>kaylyn's subsites - 88x31 buttons</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="kaylyn's button archive">
     <style>
-    @font-face {
-      font-family: 'minecraft';
-      src: url('font.ttf') format('truetype');
-    }
+      @font-face {
+        font-family: 'minecraft';
+        src: url('font.ttf') format('truetype');
+      }
 
-    :root {
-      --bg-color: #0d0e12;
-      --text-color: #c0c0c0;
-      --accent-color: #ff55a3;
-      --accent-hover: #ff99c8;
-      --card-bg: #050508;
-      --card-border: #ff55a3;
-      --muted-text: #888888;
-    }
+      :root {
+        --bg-color: #0d0e12;
+        --text-color: #c0c0c0;
+        --accent-color: #ff55a3;
+        --accent-hover: #ff99c8;
+        --card-bg: #050508;
+        --card-border: #ff55a3;
+        --muted-text: #888888;
+      }
 
-    body {
-      background-color: var(--bg-color);
-      color: var(--text-color);
-      font-family: 'minecraft', monospace;
-      margin: 0;
-      padding: 0;
-      min-height: 100vh;
-    }
+      body {
+        background-color: var(--bg-color);
+        color: var(--text-color);
+        font-family: 'minecraft', monospace;
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+      }
 
-    #wrap {
-      width: 100%;
-      max-width: 800px;
-      margin: 0 auto;
-      padding: 20px;
-      box-sizing: border-box;
-      text-align: center;
-    }
+      #wrap {
+        width: 100%;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px;
+        box-sizing: border-box;
+        text-align: center;
+      }
 
-    .nav {
-      display: flex;
-      justify-content: flex-end;
-      gap: 16px;
-      margin-bottom: 30px;
-    }
+      .nav {
+        display: flex;
+        justify-content: flex-end;
+        gap: 16px;
+        margin-bottom: 30px;
+      }
 
-    .nav a, a {
-      color: var(--accent-color);
-      text-decoration: none;
-      transition: color 0.2s ease;
-    }
+      .nav a, a {
+        color: var(--accent-color);
+        text-decoration: none;
+        transition: color 0.2s ease;
+      }
 
-    .nav a:hover, a:hover {
-      color: var(--accent-hover);
-    }
+      .nav a:hover, a:hover {
+        color: var(--accent-hover);
+      }
 
-    .main-title {
-      font-size: 2.5em;
-      color: #ffffff;
-      margin-bottom: 20px;
-    }
+      .main-title {
+        font-size: 2.5em;
+        color: #ffffff;
+        margin-bottom: 20px;
+      }
 
-    .card {
-      background-color: var(--card-bg);
-      border: 1px solid var(--card-border);
-      padding: 24px;
-      border-radius: 4px;
-      text-align: left;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
-      margin-bottom: 20px;
-    }
+      .card {
+        background-color: var(--card-bg);
+        border: 1px solid var(--card-border);
+        padding: 24px;
+        border-radius: 4px;
+        text-align: left;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+        margin-bottom: 20px;
+      }
 
-    .card h2 {
-      color: var(--accent-color);
-      margin-top: 0;
-      font-size: 1.4em;
-    }
+      .card h2 {
+        color: var(--accent-color);
+        margin-top: 0;
+        font-size: 1.4em;
+      }
 
-    .outro {
-      font-size: 0.9em;
-      color: var(--muted-text);
-      margin-top: 12px;
-      margin-bottom: 0;
-    }
+      .outro {
+        font-size: 0.9em;
+        color: var(--muted-text);
+        margin-top: 12px;
+        margin-bottom: 0;
+      }
 
-    .search-input {
-      width: 100%;
-      box-sizing: border-box;
-      background-color: var(--bg-color);
-      border: 1px solid var(--card-border);
-      color: #ffffff;
-      font-family: 'minecraft', monospace;
-      font-size: 0.95em;
-      padding: 10px 12px;
-      border-radius: 4px;
-      margin-top: 12px;
-      outline: none;
-    }
+      .search-input {
+        width: 100%;
+        box-sizing: border-box;
+        background-color: var(--bg-color);
+        border: 1px solid var(--card-border);
+        color: #ffffff;
+        font-family: 'minecraft', monospace;
+        font-size: 0.95em;
+        padding: 10px 12px;
+        border-radius: 4px;
+        margin-top: 12px;
+        outline: none;
+      }
 
-    .search-input:focus {
-      border-color: var(--accent-hover);
-    }
+      .search-input:focus {
+        border-color: var(--accent-hover);
+      }
 
-    .buttons {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 8px;
-      margin-top: 16px;
-    }
+      .buttons {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 16px;
+      }
 
-    .buttons img {
-      width: 88px;
-      height: 31px;
-      image-rendering: pixelated;
-      cursor: pointer;
-      border: 1px solid transparent;
-      transition: transform 0.1s ease, border-color 0.15s ease;
-    }
+      .buttons img {
+        width: 88px;
+        height: 31px;
+        image-rendering: pixelated;
+        cursor: pointer;
+        border: 1px solid transparent;
+        transition: transform 0.1s ease, border-color 0.15s ease;
+      }
 
-    .buttons img:hover {
-      transform: scale(1.08);
-      border-color: var(--accent-color);
-    }
+      .buttons img:hover {
+        transform: scale(1.08);
+        border-color: var(--accent-color);
+      }
 
-    #toast {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      background-color: var(--card-bg);
-      border: 1px solid var(--accent-color);
-      color: #ffffff;
-      padding: 10px 16px;
-      border-radius: 4px;
-      font-size: 0.9em;
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.2s ease;
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
-    }
+      #toast {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background-color: var(--card-bg);
+        border: 1px solid var(--accent-color);
+        color: #ffffff;
+        padding: 10px 16px;
+        border-radius: 4px;
+        font-size: 0.9em;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.2s ease;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
+      }
 
-    #toast.show {
-      opacity: 1;
-    }
-  </style>
+      #toast.show {
+        opacity: 1;
+      }
+    </style>
   </head>
   <body>
-   <div id="wrap">
-   <nav class="nav">
-   <a href="https://imsoroban.github.io/">home</a>
-      <a href="https://github.com/imsoroban/88x31">github</a>
-   </nav>
+    <div id="wrap">
+      <nav class="nav">
+        <a href="https://imsoroban.github.io/">home</a>
+        <a href="https://github.com/imsoroban/88x31">github</a>
+      </nav>
 
-<h1 class="main-title">88x31 button archive</h1>
+      <h1 class="main-title">88x31 button archive</h1>
 
-<div class="card">
-<h2>about</h2>
-<p>collection of 88x31 buttons</p>
-<p class="outro" id="status">loading buttons</p>
-<input type="text" id="search" class="search-input" placeholder="filter by filename...">
-  </div>
-       
-       <div class="card">
-           <div class=buttons id="wall"></div>
-       </div>
-       </div>
+      <div class="card">
+        <h2>about</h2>
+        <p>collection of 88x31 buttons</p>
+        <p class="outro" id="status">loading buttons...</p>
+        <input type="text" id="search" class="search-input" placeholder="filter by filename...">
+      </div>
 
-       <div id="toast">copied url</div>
+      <div class="card">
+        <div class="buttons" id="wall"></div>
+      </div>
+    </div>
 
-       <script>
-    const USER = 'imsoroban';
-    const REPO = '88x31';
-    const FOLDER = 'gifs'
+    <div id="toast">copied url</div>
 
-    const wall = document.getElementById('wall');
-    const status = document.getElementById('status');
-    const search = document.getElementById('search');
-    const toast = document.getElementById('toast');
-    let toastTimer;
+    <script>
+      const USER = 'imsoroban';
+      const REPO = '88x31';
+      const FOLDER = 'gifs';
+      const IMAGE_EXT_RE = /\.(gif|png|jpe?g|webp|avif)$/i;
 
-    function showToast(msg) {
-      toast.textContent = msg;
-      toast.classList.add('show');
-      clearTimeout(toastTimer);
-    }
+      const wall = document.getElementById('wall');
+      const status = document.getElementById('status');
+      const search = document.getElementById('search');
+      const toast = document.getElementById('toast');
+
+      let allButtons = [];
+      let toastTimer;
+
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.remove('show');
+        }, 1800);
+      }
+
+      async function copyUrl(url, name) {
+        try {
+          await navigator.clipboard.writeText(url);
+          showToast(`copied url for ${name}`);
+        } catch {
+          showToast('could not copy url');
+        }
+      }
+
+      function renderButtons(items) {
+        wall.replaceChildren();
+
+        if (!items.length) {
+          const empty = document.createElement('p');
+          empty.className = 'outro';
+          empty.textContent = 'no matching buttons found.';
+          wall.appendChild(empty);
+          return;
+        }
+
+        const fragment = document.createDocumentFragment();
+        for (const item of items) {
+          const img = document.createElement('img');
+          img.src = item.url;
+          img.alt = item.name;
+          img.title = `${item.name} (click to copy url)`;
+          img.loading = 'lazy';
+          img.addEventListener('click', () => copyUrl(item.url, item.name));
+          fragment.appendChild(img);
+        }
+        wall.appendChild(fragment);
+      }
+
+      function handleSearch() {
+        const q = search.value.trim().toLowerCase();
+        if (!q) {
+          renderButtons(allButtons);
+          status.textContent = `showing ${allButtons.length} buttons`;
+          return;
+        }
+        const filtered = allButtons.filter((b) => b.name.toLowerCase().includes(q));
+        renderButtons(filtered);
+        status.textContent = `showing ${filtered.length} of ${allButtons.length} buttons`;
+      }
+
+      async function loadButtons() {
+        const apiUrl = `https://api.github.com/repos/${USER}/${REPO}/contents/${FOLDER}`;
+        try {
+          const res = await fetch(apiUrl);
+          if (!res.ok) {
+            throw new Error(`HTTP ${res.status}`);
+          }
+          const data = await res.json();
+          if (!Array.isArray(data)) {
+            throw new Error('Unexpected response format');
+          }
+
+          allButtons = data
+            .filter((entry) => entry.type === 'file' && IMAGE_EXT_RE.test(entry.name))
+            .map((entry) => ({
+              name: entry.name,
+              url: entry.download_url || `https://raw.githubusercontent.com/${USER}/${REPO}/main/${FOLDER}/${encodeURIComponent(entry.name)}`
+            }))
+            .sort((a, b) => a.name.localeCompare(b.name));
+
+          renderButtons(allButtons);
+          status.textContent = `loaded ${allButtons.length} buttons (click any button to copy its url)`;
+        } catch (err) {
+          status.textContent = `failed to load buttons (${err.message})`;
+        }
+      }
+
+      search.addEventListener('input', handleSearch);
+      loadButtons();
+    </script>
   </body>
 </html>
